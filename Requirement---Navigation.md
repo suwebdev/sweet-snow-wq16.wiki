@@ -1,5 +1,3 @@
-Navigation
-
 ### Description
 
 Create an intuitive navigation system throughout our site that allows readers to quickly find what they are looking for.
