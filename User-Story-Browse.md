@@ -1,6 +1,4 @@
-## User story Browse
-
-As a user I want to browse the website by author, poem title, and keyword.
+## As a user I want to browse the website by author, poem title, and keyword.
 
 ## Acceptance criteria
 The website has a page that lists all authors in the database, alphabetically.
