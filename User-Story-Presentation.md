@@ -10,7 +10,7 @@
 
 5. As a user, I want to be able to view content presentation that has ample room in spacing, so that I can enjoy viewing without straining my eyes.
 
-**Estimated size**: Large
+**Estimated Size**: Large
 
 **Acceptance Criteria**: 
 
