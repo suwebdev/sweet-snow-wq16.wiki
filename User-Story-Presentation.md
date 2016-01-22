@@ -1,5 +1,17 @@
 ## As a user, I want to be able to view the content presentation without straining my eyes, so that I can enjoy the site.
 
+## As a user, I want to be able to read font styles that compliment one another, so that the content I’m reading is legible.
+
+## As a user, I want to be able to stay focused on reading content, so that I won’t be distracted by the colors of the site.
+
+## As a user, I want to be able to see the text with appropriate color fonts, so that I can see the text and be able to read it.
+
 ### Acceptance Criteria: 
 
-The architecture structure of the site should flow along with the content and images with no clutter or distractions. 
+* The architecture structure of the site should flow along with the content and images with no clutter or distractions. 
+
+* If using different font styles, they should all compliment one another. The font styles should also be legible for reading.
+
+* The colors of the site should compliment one another and subtle to the eyes.
+
+* Use text colors that are easily seen and legible to read.
