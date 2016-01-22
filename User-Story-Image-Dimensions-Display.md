@@ -1,10 +1,14 @@
-## As a user, I want to see images displayed in the correct dimensions, so that I can enjoy the image along with what I am reading.
+**Stories**:
 
-## As a user, I want to see images displayed properly, so that I can focus on reading and enjoy the images along with it.
+1. As a user, I want to see images displayed in the correct dimensions, so that I can enjoy the image along with what I am reading.
 
-## As a user, I want to see images that are appropriate and not offensive, so that I can feel comfortable while I’m on the site.
+2. As a user, I want to see images displayed properly, so that I can focus on reading and enjoy the images along with it.
 
-### Acceptance Criteria: 
+3. As a user, I want to see images that are appropriate and not offensive, so that I can feel comfortable while I’m on the site.
+
+**Estimated size**: Medium
+
+**Acceptance Criteria**: 
 
 * If the dimensions of image is changed, it should be scaled proportionately. Images shall not looked stretched or blurry. 
 
