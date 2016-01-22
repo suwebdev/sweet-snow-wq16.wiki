@@ -6,7 +6,7 @@
 
 3. As a user, I want to see images that are appropriate and not offensive, so that I can feel comfortable while I’m on the site.
 
-**Estimated size**: Medium
+**Estimated Size**: Medium
 
 **Acceptance Criteria**: 
 
