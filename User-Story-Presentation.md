@@ -6,6 +6,8 @@
 
 ## As a user, I want to be able to see the text with appropriate color fonts, so that I can see the text and be able to read it.
 
+## As a user, I want to be able to view content presentation that has ample room in spacing, so that I can enjoy viewing without straining my eyes.
+
 ### Acceptance Criteria: 
 
 * The architecture structure of the site should flow along with the content and images with no clutter or distractions. 
@@ -15,3 +17,5 @@
 * The colors of the site should compliment one another and subtle to the eyes.
 
 * Use text colors that are easily seen and legible to read.
+
+* When displaying the content presentation, there should be appropriate spacing in places to keep it easy on the eyes. As for the amount of spacing, that is up to your discretion on what is appropriate for presenting content.
