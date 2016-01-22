@@ -1,5 +1,9 @@
-## As a user, I want to see images that relate to what I am reading, so that I can relate to the content.
+**Story**: 
 
-### Acceptance Criteria: 
+As a user, I want to see images that relate to what I am reading, so that I can relate to the content.
 
-If using creative commons license images, use images that are relative to the content. 
+**Estimated Size**: Small
+
+**Acceptance Criteria**: 
+
+* If using creative commons license images, use images that are relative to the content. 
